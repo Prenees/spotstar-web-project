@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPOTSTAR-LOGIN</title>
+    <style>
+        body{
+           background: url(https://img.freepik.com/free-vector/geometric-gradient-futuristic-background_23-2149116406.jpg);
+           background-size: cover;
+           background-repeat: no-repeat;
+        }
+        .one{
+            display: flex;
+            width: 400px;
+            height: 350px;
+            flex-direction: column;
+            border: 3px;
+            align-items: center;
+            border-style: solid;
+            border-color: black;
+            padding: 30px;
+            border-radius: 30px;
+            box-shadow: 0 4px 20px rgba(25, 127, 230, 0.3);
+          
+        }
+        input[type="submit"]{
+            margin-left: 50px;
+            margin-top: 10px;
+            width: 100px;
+            height: 35px;
+            border-style: solid;
+            border-radius: 10px;
+            cursor: pointer;
+            background-color: lightseagreen;
+            color: white;
+        }
+        input{
+            border-radius: 10px;
+            padding: 10px;
+        }
+        input[type="submit"]:hover{
+            background-color:rgb(78, 71, 177);
+            transition-duration: 0.5s;
+            transform: scale(1.1);
+        }
+        input[type="text"]{
+            width: 175px;
+            padding: 10px;
+            margin: 7px;
+        }
+        input[type="text"]:hover{
+            transform: scale(1.1);
+            background-color: lightgrey;
+            
+        }
+        p{
+            color:azure;
+        }
+        h4{
+            color:crimson;
+        }
+        h4:hover{
+            color: darkcyan;
+            transform: scale(1);
+        }
+        h1{
+            color: lightskyblue;
+        }
+        h2{
+            color: lightskyblue;
+        }
+
+    </style>
+</head>
+<body>
+    <center>
+    <h1>SPOTSTAR</h1>
+    <h2>LOGIN</h2>
+    <div class="one">
+    <table>
+        
+        <tr>
+           <td>
+            <input type="text" placeholder="Username">
+           </td>
+        </tr>
+        <tr>
+            <td></td>
+        </tr>
+        <tr>
+           <td><input type="text" placeholder="Password"></td>
+        </tr>
+        
+         <tr>
+           <td><a href="./HTML/welcome.html"><input type="submit" value="Login"></a></td>
+           
+        </tr>
+        <tr>
+           <td>
+            <a href="./HTML/forgetpass.html"><h4>Forget Password</h4></a>
+           </td>
+        </tr>
+
+        <tr>
+            <td><p>Are you new user?</p></td>
+        </tr>
+        <tr>
+            <td> <div id="two"><a href="./HTML/signup.html"> <input type="submit" value="SignUp"></a></div></td>
+        </tr>
+       
+    </table>
+    </div>
+    </center>
+</body>
+</html>

@@ -1,0 +1,107 @@
+body {
+      background-color: lightgray;
+      font-family: Arial, sans-serif;
+    }
+    #top {
+      display: flex;
+      text-align: center;
+      height: 60px;
+      border-radius: 20px;
+      background-color:#1a1a1a;
+      color: #ffffff;
+      align-items: center;
+      position: sticky;
+      top: 0%;
+      padding: 0 20px;
+      z-index: 1;
+    }
+    .top-content {
+      width: 600px;
+      margin-left: 250px;
+    }
+    .top-content1{
+        padding-left: 30px;
+        cursor: pointer;
+    }
+    .top-content1:hover{
+        text-decoration: underline;
+        transform: scale(1.1)
+    }
+    input[type="text"] {
+      padding-left: 10px;
+      position: relative;
+      width: 200px;
+      height: 20px;
+      border-radius: 5px;
+      margin-left: 300px;
+    }
+     input{
+        border-style: solid;
+        border-radius: 15px;
+        border-color: black;
+        width: 100px;
+        height: 40px;
+    }
+     input[type=button]:hover{
+            background-color: lightblue;
+            cursor: pointer;
+        }
+     input[type=button]:active{
+            background-color: cyan;
+        }
+
+            .container {
+            display: flex;
+            justify-content: center;
+        }
+        .one, .one1 {
+            flex: 1;
+        }
+        .one img {
+            display: block; /* block instead of flex */
+            width: 100%;
+            height: 80%;
+            object-fit: cover;
+            border-top-left-radius: 30px;
+            border-bottom-left-radius: 30px;
+        }
+        .one1 {
+            display: block;
+            text-align: justify;
+            padding: 30px;
+            margin-bottom: 0; /* remove bottom gap */
+        }
+        .one1 p {
+            margin-bottom: 10px;
+        }
+        table {
+            display: table;
+            margin-bottom: 0; /* remove gap */
+            border-collapse: collapse;
+            width: 100%;
+        }
+        .tab td {
+            padding: 8px;
+        }
+        .three {
+            margin: 0;
+            padding-top: 0; /* remove top gap */
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            background-color: rgb(203, 196, 196);
+        }
+        .two {
+            width: 220px;
+            color: rgb(43, 41, 41);
+            padding: 20px;
+            margin-bottom: 60px;
+            border-radius: 20px;
+            box-shadow: 0 4px 20px rgba(61, 140, 193, 0.3);
+            text-align: center;
+        }
+        .two img {
+            width: 200px;
+            border-radius: 30px;
+            cursor: pointer;
+        }

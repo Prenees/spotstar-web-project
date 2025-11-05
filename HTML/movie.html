@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotstar Movies 🎥</title>
+
+    <style>
+         #nav{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color:#1a1a1a;
+            color: #ffffff;
+            height: 70px;
+            text-align: center;
+            position: sticky;
+            top: 0%;
+            border-radius: 20px;    
+        }
+        body{
+            background-color: lightgrey;
+        }
+        #tam,#mal{
+            display: flex;
+            flex-wrap: wrap;
+            padding-top: 30px;
+            justify-content: space-around;
+        }
+        img{
+            width: 250px;
+            height: 250px;
+            border-radius: 20px;
+        }
+        img:hover{
+            transform: scale(1.1);
+            cursor: pointer;
+        }
+        input{
+            border-style: solid;
+            border-top-width: 2px;
+            border-right-width: 2px;
+            border-bottom-width: 2px;
+            border-left-width: 2px;
+            cursor: pointer;
+            width: 100px;
+            height: 40px;
+            border-color: black;
+            border-radius: 20px;
+        }
+        input:hover{
+            background-color: lightblue;
+        }
+        input:active{
+            background-color: cyan;
+        }
+        h1{
+            margin-left: 50px;
+        }
+    </style>
+</head>
+<body>
+    <div id="nav" >
+    <h1>Spotstar-Movies 🎥</h1>
+    </div>
+    <center>
+    <h1 style="color: darkgoldenrod;">Welcome to Spotstar Movies</h1>
+    <span>
+        <p>Explore the world of cinema from classics to the latest blockbusters!</p>
+    </span>
+     <h3>Choose Your Language ⬇️</h3>
+     
+            <a href="./movies/tamil.html"><td><input type="button" value="Tamil"></td></a>&nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="./movies/malayalam.html"><td><input type="button" value="Malayalam"></td></a> 
+    </center>
+    <h1>Recommed Movies:</h1>
+    <div id="tam">
+          <div>
+          <a href="./movies/cooli.html"><img src="./movies/image/download.jpeg" alt=""></a>
+          </div>
+          <div>
+            <a href="./movies/eleven.html"><img src="./movies/image/eleven.jpeg" alt=""></a>
+        </div>
+          <div>
+            <a href="./movies/thalaivanthalaivi.html"><img src="./movies/image/thalaivan-thalaivi.jpeg" alt=""></a>
+        </div>
+          <div>
+            <a href="./movies/dna.html"><img src="./movies/image/dna.jpeg" alt=""></a>
+        </div>
+        </div>
+        <div id="mal">
+            <div>
+                 <a href="./movies/thudarum.html"><img src="./movies/image/thudarum.jpeg" alt=""></a>
+            </div>
+            <div>
+                <a href="./movies/padakalam.html"><img src="./movies/image/padakalam.jpeg" alt=""></a>
+            </div>
+            <div>
+                <a href="./movies/identity.html"><img src="./movies/image/identity.jpeg" alt=""></a>
+            </div>
+            <div>
+                <a href="./movies/moonwalk.html"><img src="./movies/image/moonwalk.jpeg" alt=""></a>
+            </div>
+        </div>
+        <div>
+            <center>
+                <a href="/HTML/welcome.html"><input type="button" value="Back"></a>
+            </center>
+            
+        </div>
+
+   
+</body>
+</html>
